@@ -1,0 +1,12 @@
+{
+  "name": "@darwinian/gap-filler",
+  "version": "0.1.0",
+  "description": "Composable gap-filling role: close one named gap with sourced findings. A deep-research panel role; reusable standalone. Skill-only, no MCP servers.",
+  "stability": "experimental",
+  "skills": {
+    "include": [
+      "gap-filler"
+    ]
+  },
+  "servers": {}
+}
